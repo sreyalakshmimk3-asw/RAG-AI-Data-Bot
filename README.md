@@ -1,3 +1,5 @@
+> **Note:** This is Version 1 of my RAG project (semantic search only). Newer versions: [V2 hybrid retrieval](https://github.com/sreyalakshmimk3-asw/AI-Data-Bot-V2) and [V3 Streamlit app](https://github.com/sreyalakshmimk3-asw/RAG-3.0).
+
 # 🤖 AI-Powered Data Bot (RAG Pipeline)
 
 An advanced Retrieval-Augmented Generation (RAG) pipeline built using **Python, LangChain, and ChromaDB**, powered by the **Google Gemini API**. This bot allows users to upload local documents (PDF or TXT) and have intelligent, context-aware conversations with their data without manual searching.
